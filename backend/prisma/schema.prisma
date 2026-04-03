@@ -1,0 +1,28 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id       Int      @id @default(autoincrement())
+  username String   @unique
+  password String
+  createAt DateTime @default(now())
+  resumes  Resume[]
+
+  @@index([username])
+}
+
+model Resume {
+  id       Int      @id @default(autoincrement())
+  json     Json
+  authorId Int
+  createAt DateTime @default(now())
+  updateAt DateTime @default(now())
+  author   User     @relation(fields: [authorId], references: [id])
+}

@@ -1,0 +1,42 @@
+{
+  "name": "resume-dog-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:push": "prisma db push",
+    "prisma:pull": "prisma db pull",
+    "prisma:studio": "prisma studio",
+    "start": "node dist/bin/www.js",
+    "build": "tsc --project tsconfig.json",
+    "clean": "rimraf dist",
+    "rebuild": "npm run clean && npm run build",
+    "dev": "nodemon bin/www.ts"
+  },
+  "dependencies": {
+    "@prisma/adapter-better-sqlite3": "^7.2.0",
+    "@prisma/client": "^6.19.1",
+    "bcryptjs": "^3.0.3",
+    "debug": "~2.6.9",
+    "dotenv": "^17.2.3",
+    "express": "~5.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "~1.9.1",
+    "puppeteer": "^24.34.0",
+    "zod": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/debug": "^4.1.12",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/morgan": "^1.9.10",
+    "@types/node": "^25.0.3",
+    "nodemon": "^3.1.11",
+    "prisma": "^6.19.1",
+    "rimraf": "^6.1.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
