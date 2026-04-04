@@ -29,7 +29,7 @@ const ResumeTableCard: React.FC = () => {
   const [tableParams, setTableParams] = useState<PaginationParams>({
    pagination: {
      showSizeChanger: true,
-     size: "default",
+     size: undefined,
      current: 1,
      pageSize: 10,
    }
