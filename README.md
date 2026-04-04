@@ -1,11 +1,17 @@
-# Resume Dog - 简历狗
+# 🐕 Resume Dog - 简历狗
 
 一款完全复刻[简历猫](https://jianlimao.com/)的网站，包含前后端的完整功能，技术栈基本复刻原网站。<br>
 > 目前暂无预览站点，推荐自行部署，未来会在 Releases 中发布集成 Node.js 环境和 Nginx 服务的压缩包，内置一键启动和关闭脚本，方便部署
 
+### ⚠ 注意
+
+在启动服务之前，务必检查本机的 3000/tcp 和 8000/tcp 端口均未被占用，这两个端口为前后端服务监听的端口。
+Releases 中的集成环境一样要注意。<br>
+未来我会提供一键关闭端口占用的脚本，执行之前务必做好其他程序的数据备份。
+
 ---
 
-## 前端部分 _Front-end_
+## 💻 前端部分 _Front-end_
 
 ### 技术栈
 全站采用 Next.js 框架用于纯前端构建，使用 TypeScript + React.js 结合 [Ant Design](https://ant.design/) 组件库开发核心界面，
@@ -35,7 +41,7 @@ yarn build
 
 ---
 
-## 后端部分 _Back-end_
+## 🖥 后端部分 _Back-end_
 
 ### 技术栈
 后端采用 TypeScript + Express.js 实现后端完整的 API 功能；<br>
